@@ -21,6 +21,12 @@ _Shapeless recipe:_
 
 **Note:** Cobblestone may also be replaced with any of: stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
+### More Nether Bricks
+
+The Nether Bricks and Red Nether Bricks recipes now yield 4 blocks instead of 1.
+
+![](https://gyazo.com/06572624ee8f82e7f452e16c20d6b3c2)
+
 ### More Trapdoors
 
 All wooden trapdoor recipes now give 6 trapdoors instead of 2.
