@@ -24,6 +24,6 @@ Here are the other packs we will be using this season:
 
 Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#Kffq6b
 
-Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#Q6rWhu
+Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#mtKmrb
 
 Armor Statues: https://www.curseforge.com/minecraft/customization/armor-statues-datapack
