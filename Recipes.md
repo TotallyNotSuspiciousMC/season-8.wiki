@@ -27,6 +27,12 @@ The Nether Bricks and Red Nether Bricks recipes now yield 4 blocks instead of 1.
 
 ![](https://i.gyazo.com/06572624ee8f82e7f452e16c20d6b3c2.png)
 
+### More Stairs
+
+When crafted in a crafting table, all stairs now yield 6 stairs instead of 4.
+
+![](https://i.gyazo.com/18ef31c0e0533a8300b865cd24955eaf.png)
+
 ### More Trapdoors
 
 All wooden trapdoor recipes now give 6 trapdoors instead of 2.
