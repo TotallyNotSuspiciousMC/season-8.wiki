@@ -4,7 +4,11 @@ Here you can find information relating to changes to recipes, loot tables, advan
 
 # World Generation 
 
+
+
 # Swampier Swamps 
+
+This stand-alone datapack makes the swamps 'swampier'. It replaces the old oak based swamp trees with the new mangrove trees, and adds some mud to the ground in base swamps. If you want to use this datapack yourself, you can download it here: https://www.planetminecraft.com/data-pack/swampier-swamps/
 
 # Other Datapacks 
 
