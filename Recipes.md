@@ -21,6 +21,12 @@ _Shapeless recipe:_
 
 **Note:** Cobblestone may also be replaced with any of: stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
+### More Trapdoors
+
+All wooden trapdoor recipes now give 6 trapdoors instead of 2.
+
+![](https://i.gyazo.com/425e86a0778fc940150f4171310d8aff.png)
+
 ### Obsidian
 
 _Shapeless recipe:_
