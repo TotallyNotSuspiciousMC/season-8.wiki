@@ -2,11 +2,17 @@ Here you can find information relating to changes to recipes, loot tables, advan
 
 # Data Changes
 
+[Recipes](https://github.com/TotallyNotSuspiciousMC/season-8/wiki/Recipes)
+
+[Loot Tables](https://github.com/TotallyNotSuspiciousMC/season-8/wiki/Loot-Tables)
+
+[Advancements](https://github.com/TotallyNotSuspiciousMC/season-8/wiki/Advancements)
+
 # World Generation 
 
 [Husk Dungeons](https://github.com/TotallyNotSuspiciousMC/season-8/wiki/Husk-Dungeon)
 
-[The End (TBA)]()
+[The End (TBA)](https://github.com/TotallyNotSuspiciousMC/season-8/wiki/The-End)
 
 # Swampier Swamps 
 
