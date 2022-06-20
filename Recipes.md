@@ -5,7 +5,7 @@ The following recipes were created exclusively for TNS.
 
 _Shaped recipe:_
 
-![To craft 1 bundle, place 1 string on top of 1 leather](https://i.gyazo.com/ae1d8115bc43b7bb1752ad67672bfa0b.png)
+![To craft 1 bundle, place 1 string on top of 1 leather](https://i.gyazo.com/fb3dab0abf58bb4891f184914d57d1fc.png)
 
 ### Glow Lichen
 
