@@ -25,7 +25,7 @@ _Shapeless recipe:_
 
 The Nether Bricks and Red Nether Bricks recipes now yield 4 blocks instead of 1.
 
-![](https://gyazo.com/06572624ee8f82e7f452e16c20d6b3c2)
+![](https://i.gyazo.com/06572624ee8f82e7f452e16c20d6b3c2.png)
 
 ### More Trapdoors
 
