@@ -1,8 +1,8 @@
-## Entity Spawning
+## Spawning
 
-Husks now spawn in badlands biomes.
+Husks now spawn in badlands type biomes.
 
-## New Structures
+## Husk Dungeon
 
 Husk dungeons now generate in desert and badlands biomes, in place of regular dungeons. A greater number of them generate below `y = 0`.
 
