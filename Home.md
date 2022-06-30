@@ -1,5 +1,11 @@
 Here you can find information relating to changes to recipes, loot tables, advancements, and world generation in Season 8 of Totally Not Suspicious (TNS).
 
+# Resource Pack
+
+The resource pack can be downloaded from <https://github.com/TotallyNotSuspiciousMC/season-8/releases/tag/resources-1.0>
+
+[Disable Resource Pack download on login tutorial](https://github.com/TotallyNotSuspiciousMC/season-8/wiki/Disable-Resource-Pack)
+
 # Data Changes
 
 [Recipes](https://github.com/TotallyNotSuspiciousMC/season-8/wiki/Recipes)
