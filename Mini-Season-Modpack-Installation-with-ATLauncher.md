@@ -50,4 +50,6 @@ Congratulations! The mod pack should now be installed. It may take a few seconds
 
 <img src="https://user-images.githubusercontent.com/53499406/205472856-8786b731-a833-47f6-aeb1-53f228211d28.png" width=40%/>
 
+# Joining TNS 
 
+The server for the mini-season is different from the regular SMP. The IP is `mini.totallynotsuspicious.com`. However, this should already be listed in your Multiplayer tab. 
