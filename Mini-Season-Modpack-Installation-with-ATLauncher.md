@@ -1,5 +1,7 @@
 This is a guide on how to manually install the TNS Mini Season mod pack with the ATLauncher. You may use other launchers, such as CurseForge or MultiMC if you wish. However, for simplicity, we will only be providing support for ATLauncher. If you have any trouble installing the ATLauncher or the modpack, feel free to open a tick in #help and staff will do their best to help you, or ask your fellow server mates in #chat. 
 
+Modrinth also has a guide on playing mod packs with a variety of launchers. You can find it here: https://docs.modrinth.com/docs/modpacks/playing_modpacks/
+
 # Installing ATLauncher
 
 The recommended launcher for using the TNS Mini Season is ATLauncher. You can download it here: https://atlauncher.com/downloads
