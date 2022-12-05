@@ -46,6 +46,16 @@ Browse to where you downloaded the mod pack and select it, then press "open" to 
 
 Select **Import**. If you want, you can rename the instance at this point. Otherwise, press **Install** to finish installing the mod pack. 
 
+### Browser Download Mods
+
+You may be asked to download a couple of mods manually from your browser. This is due to some weird policies of CurseForge that I cannot change. All you need to do is open these up and download the stated version to your standard downloads folder. ATLauncher will be able to automatically find and install them from there.
+
+![](https://cdn.discordapp.com/attachments/737467697201414234/1049136103472513144/image.png)
+
+<br/>
+<br/>
+<br/>
+
 Congratulations! The mod pack should now be installed. It may take a few seconds as ATLauncher downloads all the mods and resources necessary. Just press **Play** on the instance to play the mod pack!  
 
 <img src="https://user-images.githubusercontent.com/53499406/205472856-8786b731-a833-47f6-aeb1-53f228211d28.png"/>
