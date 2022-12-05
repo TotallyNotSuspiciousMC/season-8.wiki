@@ -20,13 +20,13 @@ To do this, first go to the **Accounts** section of ATLauncher.
 
 Select "Login with Microsoft". This will open a Microsoft login page in your web browser. Sign in to your Microsoft account associated with your copy of Minecraft: Java Edition. After logging in, you will be asked to allow ATLauncher to access some basic information about your Xbox Live profile. In order to use ATLauncher, you will have to agree to these terms. 
 
-<img src="https://user-images.githubusercontent.com/53499406/205472203-c1d45e27-7645-4a4f-ae72-c24304d428aa.png" width=40%/>
+<img src="https://user-images.githubusercontent.com/53499406/205472203-c1d45e27-7645-4a4f-ae72-c24304d428aa.png"/>
 
 After signing in, go back to ATLauncher where a dialog box will ask you to confirm your account. After pressing "yes", you can close your browser tab.
 
 Make sure to select your account and you're good to go!
 
-<img src="https://cdn.discordapp.com/attachments/297157792723238913/1048798933813575700/image.png" width=40%/>
+<img src="https://cdn.discordapp.com/attachments/297157792723238913/1048798933813575700/image.png"/>
 
 # Installing the Mod Pack
 
