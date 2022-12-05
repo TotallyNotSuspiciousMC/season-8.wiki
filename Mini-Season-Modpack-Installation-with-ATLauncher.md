@@ -15,7 +15,7 @@ In order to use ATLauncher, you will need to sign in to your Microsoft account a
 To do this, first go to the **Accounts** section of ATLauncher.
 
 <center>
-<img src="https://cdn.discordapp.com/attachments/297157792723238913/1048796212557533257/image.png", width=40% />
+<img src="https://cdn.discordapp.com/attachments/297157792723238913/1048796212557533257/image.png"/>
 </center>
 
 Select "Login with Microsoft". This will open a Microsoft login page in your web browser. Sign in to your Microsoft account associated with your copy of Minecraft: Java Edition. After logging in, you will be asked to allow ATLauncher to access some basic information about your Xbox Live profile. In order to use ATLauncher, you will have to agree to these terms. 
@@ -36,11 +36,11 @@ First, download the mod pack from the [releases tab here]()<sup>TBA</sup>. You h
 
 Once you have that downloaded, go to the **Instances** tab in ATLauncher. 
 
-<img src="https://user-images.githubusercontent.com/53499406/205472625-8cd42ec8-667f-48ab-97f4-c9dccdf51709.png" width=40%/>
+<img src="https://user-images.githubusercontent.com/53499406/205472625-8cd42ec8-667f-48ab-97f4-c9dccdf51709.png"/>
 
 Next, click the **Import** button in the top-left. 
 
-<img src="https://user-images.githubusercontent.com/53499406/205472720-14c770aa-a102-4b1a-8e0f-2143b85556de.png" width=40%/>
+<img src="https://user-images.githubusercontent.com/53499406/205472720-14c770aa-a102-4b1a-8e0f-2143b85556de.png"/>
 
 Browse to where you downloaded the mod pack and select it, then press "open" to import it to ATLauncher. 
 
@@ -48,7 +48,7 @@ Select **Import**. If you want, you can rename the instance at this point. Other
 
 Congratulations! The mod pack should now be installed. It may take a few seconds as ATLauncher downloads all the mods and resources necessary. Just press **Play** on the instance to play the mod pack!  
 
-<img src="https://user-images.githubusercontent.com/53499406/205472856-8786b731-a833-47f6-aeb1-53f228211d28.png" width=40%/>
+<img src="https://user-images.githubusercontent.com/53499406/205472856-8786b731-a833-47f6-aeb1-53f228211d28.png"/>
 
 # Joining TNS 
 
