@@ -56,7 +56,7 @@ You may be asked to download a couple of mods manually from your browser. This i
 
 Congratulations! The mod pack should now be installed. It may take a few seconds as ATLauncher downloads all the mods and resources necessary. Just press **Play** on the instance to play the mod pack!  
 
-You may need to adjust some settings and configs to be as you like them. I've set some configs and keybindings already for you, but if there's anything specific about how *you* like to play Minecraft, you will obviously need to set that yourself.
+You may need to adjust some settings and configs to be as you like them. I've set some configs and keybindings already for you, to make sure that any obvious clashes are resolved. But if there's anything specific about how *you* like to play Minecraft, you will obviously need to set that yourself.
 
 <img src="https://user-images.githubusercontent.com/53499406/205472856-8786b731-a833-47f6-aeb1-53f228211d28.png"/>
 
