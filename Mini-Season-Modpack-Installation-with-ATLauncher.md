@@ -63,3 +63,7 @@ You may need to adjust some settings and configs to be as you like them. I've se
 # Joining TNS 
 
 The server for the mini-season is different from the regular SMP. The IP is `mini.totallynotsuspicious.com`. However, this should already be listed in your Multiplayer tab. 
+
+# Setting GPU Notice
+
+For people with GPUs, you may need to configure your PC to use your actual GPU and not your internal graphics card. Setting this should improve performance *drastically*. Obviously, how you do this is dependent on your OS and hardware, but for 64-bit Windows users with NVIDIA graphics cards: you can do this in the NVIDIA Control Panel. Go to `Manage 3D Settings` -> `Program Settings` and set the app `C:\Users\[Your User]\appdata\roaming\atlauncher\runtimes\minecraft\java-runtime-gamma\windows-x64\java-runtime-gamma\bin\javaw.exe` (default location) to use your "High-Performance NVIDIA processor".
