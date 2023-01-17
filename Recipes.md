@@ -74,6 +74,6 @@ See also: [loot table](https://github.com/TheDeathlyCow/tns7/wiki/Loot-Tables) r
 
 _Shaped recipe:_
 
-![To craft 2 wet sponge, place four wool in each corner, 1 pufferfish in the centre, and 2 nautilus shells to left and right of the pufferfish](https://i.gyazo.com/9bb42e1728f4bcd04246f8476430d412.png)
+![To craft 4 wet sponge, place four wool in each corner, 1 pufferfish in the centre, and 2 nautilus shells to left and right of the pufferfish](https://cdn.discordapp.com/attachments/297157792723238913/1064770215361126410/image.png)
 
 **Note:** The yellow wool may be replaced with wool of any colour.
